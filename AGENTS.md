@@ -60,3 +60,7 @@ is no build system, no test suite, and no generator scripts in-repo.
   issues only.
 - `ADVERSARIAL_REVIEW.md` at the root records a 2026-10-17 adversarial
   security review (no findings; only false-positive rule matches).
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
